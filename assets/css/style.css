@@ -2155,4 +2155,15 @@ body {
     }
 }
 
-/* ------------------------ How are your funds managed------------------------- */
+/* ------------------------ Button ------------------------- */
+.btn-blue{
+    /* height: 57px; */
+    background-color: #0039A7;
+    color: #fff;
+    padding: 16px 50px;
+    outline: none;
+    text-decoration: none;
+    border: none;
+    border-radius: 40px;
+    margin-top: 28px;
+}
